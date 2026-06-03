@@ -1,0 +1,38 @@
+body {
+    padding-top: 80px;
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+iframe {
+    border-radius: 10px;
+}
+
+/* 🔵 Redes sociais */
+.socials {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.socials a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #333;
+    transition: 0.3s;
+}
+
+.socials a:hover {
+    color: #007bff;
+}
+
+.socials a i {
+    margin-right: 8px;
+}

@@ -1,0 +1,25 @@
+body {
+    padding-top: 80px;
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+.carros {
+    margin-top: 50px;
+}
+
+.thumbnail {
+    background: white;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.thumbnail img {
+    height: 250px;
+    object-fit: cover;
+}
+
+h1 {
+    margin-bottom: 40px;
+}
+
